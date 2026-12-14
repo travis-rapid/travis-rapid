@@ -8,7 +8,7 @@
    ${\textsf{\color{#bf3c2d}spam follow account}}$ <br>
    ${\textsf{\color{#c2452d}block if unwanted !}}$ <br>
      <br> <br> ${\textsf{\color{#bf3c2d}follow }}$ <a href="https://github.com/timesly" target="_blank">@timesly</a>
-   <br> ${\textsf{\color{#c2452d} and }}$ <a href="https://github.com/anthonytenna" target="_blank">@anthonytenna</a>
+   <br> ${\textsf{\color{#c2452d} and }}$ <a href="https://github.com/mannequin-mark" target="_blank">@mannequin-mark</a>
       <br>
       <br>
       <br>
